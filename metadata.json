@@ -1,0 +1,5 @@
+{
+  "name": "Guia Turístico Lagamar",
+  "description": "Um guia de viagem interativo para as cidades de Cananéia, Ilha Comprida, Iguape e região, usando a API Gemini para gerar informações detalhadas sobre pontos turísticos, incluindo custos e resumos de avaliações.",
+  "requestFramePermissions": []
+}
